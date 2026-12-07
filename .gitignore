@@ -1,0 +1,12 @@
+# 빌드 결과물
+/blue5
+*.o
+
+# 실행 로그
+*.log
+/file_entropy_log.txt
+/behavior_entropy_log.txt
+
+# 실험 데이터와 백업
+/target/
+/target_backup/
